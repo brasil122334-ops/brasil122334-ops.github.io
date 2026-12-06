@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.walletroutine.app",
+    "sha256_cert_fingerprints": ["24:7C:D6:66:4D:0B:C5:9F:A7:10:3D:68:E9:1C:A7:7C:99:60:2E:8E:28:CB:A5:3F:58:ED:03:BD:25:3B:78:C8"]
+  }
+}]
